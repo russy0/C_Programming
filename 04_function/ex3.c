@@ -6,6 +6,7 @@ int factorial(int n);
 int fibonacci(int n);
 int fibonacci2(int n);
 int GCD(int a, int b);
+int GCD2(int a, int b);
 
 int main(int argc, char* argv[])
 {
@@ -23,6 +24,7 @@ int main(int argc, char* argv[])
     int b = 20;
 
     printf("%d\n", GCD(a, b));
+    printf("%d\n", GCD2(a, b));
 
     return 0;
 }
@@ -65,4 +67,15 @@ int GCD(int a, int b)
 {
     if (b == 0) return a;
     return GCD(b, a % b);
+}
+
+int GCD2(int a, int b)
+{
+    while (b != 0)
+    {
+        int tmp = b;
+        b = a % b;
+        a = tmp;
+    }
+    return a;
 }
