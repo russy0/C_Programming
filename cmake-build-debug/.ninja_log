@@ -1,6 +1,0 @@
-# ninja log v6
-3	580	7966517956209490	CMakeFiles/C_Programming.dir/main.c.obj	a126c3cf03fab620
-8	53	7966517211766382	CMakeFiles/C_Programming.dir/01_io/test.c.obj	4d80ec2d0f2adbe0
-2	139	8009558996018568	build.ninja	c382204189b5d7ab
-581	648	7966517961983502	C_Programming.exe	369a0db80cb69a2b
-2	139	8009558995948580	C:/Users/russy/Desktop/workspace/C_Programming/cmake-build-debug/cmake_install.cmake	c382204189b5d7ab
