@@ -35,6 +35,22 @@ int main(int argc, char* argv[])
 
     // 배열명에 +,- 연산을 하면 자료형의 크기만큼 연산이 일어남
     printf("%p %p\n", num + 1, &num[1]);
+    printf("%p", num - 1);
+
+    num[1] = 10;
+    //num[-1] = 10;
+
+    // 5명의 플밍 점수 평균
+    int score[5];
+    int sum = 0;
+
+    for (int i = 0; i < 5; i++)
+    {
+        scanf("%d", &score[i]);
+        sum += score[i];
+    }
+    printf("평균: %.2f\n", (double)sum / 5);
+
 
     return 0;
 }
