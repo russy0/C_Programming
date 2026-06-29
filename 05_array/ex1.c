@@ -1,12 +1,14 @@
 // 1. 1차원 배열
 #include <stdio.h>
 
+#define SIZE 5
+
 int main(int argc, char* argv[])
 {
     // 배열 선언
-    char arr[5];
-    int arr2[5];
-    double arr3[5];
+    char arr[SIZE];
+    int arr2[SIZE];
+    double arr3[SIZE];
 
     printf("%llu\n", sizeof(arr));
     printf("%llu\n", sizeof(arr2));

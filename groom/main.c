@@ -1,34 +1,33 @@
 #include <stdio.h>
-#include <string.h>
 
-int main(int argc, char* argv[])
+int main()
 {
-    int a;
+	int a;
+	scanf("%d", a);
 
-    scanf("%d", &a);
+	int arr[a][a];
 
-    char arr[a][100];
-    for (int i = 0; i < a; i++)
-    {
-        scanf("%s", arr[i]);
-    }
+	int sum = 0;
+	for (int i = 0; i < a; i++)
+	{
+		if (i % 2 == 0) // 짝수 줄
+		{
+			sum += a;
+			for (int j = 0; j < a; j++) arr[i][j] = sum - j;
+		}
+		else
+		{
+			for (int j = 0; j < a; j++) arr[i][j] = sum + j;
+			sum += a;
+		}
+	}
 
-    for (int i = 0; i < a - 1; i++)
-    {
-        for (int j = 0; j < a - i - 1; j++)
-        {
-            if (strcmp(arr[j], arr[j + 1]) < 0)
-            {
-                char temp[100];
-                strcpy(temp, arr[j]);
-                strcpy(arr[j], arr[j + 1]);
-                strcpy(arr[j + 1], temp);
-            }
-        }
-    }
-
-    for (int i = 0; i < a; i++)
-    {
-        printf("%s\n", arr[i]);
-    }
+	for (int i = 0; i < a; i++)
+	{
+		for (int j = 0; j < a; j++)
+		{
+			printf("%d ", arr[i][j]);
+		}
+		printf("\n");
+	}
 }

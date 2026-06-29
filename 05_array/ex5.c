@@ -2,6 +2,7 @@
 #include <stdio.h>
 #include <string.h>
 
+int bubble_sort(int a[], int n);
 
 int main(int argc, char* argv[])
 {
@@ -79,4 +80,32 @@ int main(int argc, char* argv[])
     printf("%lld\n", sizeof(arr2[0])); // 48
     printf("%lld\n", sizeof(arr2[0][0])); // 16
     printf("%lld\n", sizeof(arr2[0][0][0])); // 4
+
+    // 일주일 급식 메뉴
+    char menu2[5][4][100];
+
+    // 버블 정렬
+    int num[5] = {5, 4, 2, 3, 1};
+
+    bubble_sort(num, 5);
+
+    return 0;
+}
+
+
+int bubble_sort(int arr[], int n)
+{
+    for (int i = 0; i < n - 1; i++)
+    {
+        for (int j = 0; j < n - 1 - i; j++)
+        {
+            if (arr[j] > arr[j + 1])
+            {
+                int temp = arr[j];
+                arr[j] = arr[j + 1];
+                arr[j + 1] = temp;
+            }
+        }
+    }
+
 }
