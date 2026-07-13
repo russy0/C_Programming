@@ -64,7 +64,7 @@ int list_entries(const char* dir, Entry entries[])
     if (hFind == INVALID_HANDLE_VALUE) return 0;
     do
     {
-        const char* n = fd.cFileName;
+        const char* n = fd.cFileNadme;
         if (n[0] == '.') continue;
         int is_dir = (fd.dwFileAttributes & FILE_ATTRIBUTE_DIRECTORY) != 0;
         size_t nl = strlen(n);
