@@ -8,6 +8,17 @@ void printArr(char** arr, int size);
 
 int main(int argc, char* argv[])
 {
+    printf("%d\n", argc);
+
+    for (int i = 0; i < argc; i++)
+    {
+        printf("[%d] %s\n", i, argv[i]);
+    }
+}
+
+
+int main2(int argc, char* argv[])
+{
     char str[10] = "apple";
 
     str[0] = 'A';
