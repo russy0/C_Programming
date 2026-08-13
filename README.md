@@ -41,11 +41,11 @@ C_Programming/
 | -  | [main.c](main.c)                      | C 파일 컴파일 및 실행기 |
 | 01 | [01_io](/01_io/README.md)             | 표준 입출력         |
 | 02 | [02_operator](/02_operator/README.md) | 연산자            |
-| 03 | [03_control](/03_contro/README.mdl)   | 반복문, 조건문       |
+| 03 | [03_control](/03_control/README.md)   | 반복문, 조건문       |
 | 04 | [04_function](/04_function/README.md) | 함수             |
 | 05 | [05_array](/05_array/README.md)       | 배열             |
 | 06 | [06_pointer](/06_pointer/README.md)   | 포인터            |
-| 07 | [07_struct](/07_struc/README.mdt)     | 구조체            |
+| 07 | [07_struct](/07_struct/README.md)     | 구조체            |
 
 ## 🚀 Getting Started
 
